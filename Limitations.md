@@ -1,4 +1,3 @@
-# Limitations
 Wianu displays each provider's website in Apple's WebKit engine. The streaming provider (not Wianu) decides whether playback is allowed and which video, audio, subtitle, and DRM profiles are offered.
 
 These restrictions can change without a Wianu update because providers update their websites and playback policies independently.
