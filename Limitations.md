@@ -2,6 +2,9 @@ Wianu displays each provider's website in Apple's WebKit engine. The streaming p
 
 These restrictions can change without a Wianu update because providers update their websites and playback policies independently.
 
+## Disney+
+Disney+ doesn't use a query search. That's why it's not possible to search movies from Wianu directly into Disney+.
+
 ## Max (formerly HBO Max)
 Max may limit browser playback to 720p for some users, title, regions, or playback configurations - even when the subscription advertises Full HD. The limit is being applied by Max.
 
